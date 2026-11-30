@@ -241,3 +241,51 @@ if (win) {
     alert("Winner!");
 }
 
+// declarando funções
+function functionName() {
+   code
+}
+
+// Tratamento de erro com parametros e condicional na função
+function getMeanTemp(temperatures) {
+     if (!(temperatures instanceof Array)) {
+         return NaN;
+     }
+     let sum = 0;
+     for (let i = 0; i < temperatures.length; i++) {
+         sum += temperatures[i];
+     }
+     return sum / temperatures.length;
+}
+console.log(getMeanTemp(10));       // -> NaN
+console.log(getMeanTemp([10, 30])); // -> 20
+
+// Metodos de fazer fatorial:
+function factorial (n) { // 1 Método
+     let result = 1;
+     while (n > 1) {
+         result *= n;
+         n--;
+     }
+     return result;
+}
+console.log(factorial(6)); // -> 720
+
+function factorial (n) { // 2 Método
+     return n > 1 ? n * factorial(n - 1) : 1;
+}
+console.log(factorial(6)); // -> 720
+
+// função callback (chamar funçao dentro da ota)
+function add(a, b) {
+     return a + b;
+}
+function multiply(a, b) {
+     return a * b;
+}
+function operation(func, first, second) {
+     return func(first, second);
+}
+console.log(operation(add, 10, 20)); // -> 30
+console.log(operation(multiply, 10, 20)); // -> 200
+
