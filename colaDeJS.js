@@ -182,3 +182,62 @@ console.log(x);
 let year = 2050;
 year = 2051;
 let newYear = year = 2052;
+
+// para definir um ternário segue a seguinte  formula: (condição) ? resultadoTrue : resultadoFalse
+let number = prompt("Enter a random number");
+alert(number > 90 && number < 110 ? "Bingo!" : "Miss")
+
+// JS usa "of" enquanto python usa "in"
+let cities = [
+    { name: "New York", population: 18.65e6 },
+    { name: "Cairo", population: 18.82e6 },
+    { name: "Mumbai", population: 19.32e6 },
+    { name: "São Paulo", population: 20.88e6 },
+    { name: "Mexico City", population: 21.34e6 },
+    { name: "Shanghai", population: 23.48e6 },
+    { name: "Delhi", population: 25.87e6 },
+    { name: "Tokyo", population: 37.26e6 }
+];
+for (let city of cities) {
+    if (city.population > 20e6) {
+     console.log(`${city.name} (${city.population})`);
+    }
+}
+
+//Ao inves de items no python é entries
+const user = { name: "Alice", age: 30, role: "Admin" };
+
+for (const [key, value] of Object.entries(user)) {
+  console.log(`${key}: ${value}`);
+}
+
+// É possivel que um bloco de codigo funcione pra mais de um case:
+let gate = prompt("Choose gate: a, b, or c");
+let win = false;
+switch (gate) {
+    case "a":
+    case "A":
+    case 1:
+    case "1":
+     alert("Gate A: empty");
+     break;
+    case "b":
+    case "B":
+    case 2:
+    case "2":
+     alert("Gate B: main prize");
+     win = true;
+     break;
+    case "c":
+    case "C":
+    case 3:
+    case "3":
+     alert("Gate C: empty");
+     break;
+    default:
+     alert("No gate " + String(gate));
+}
+if (win) {
+    alert("Winner!");
+}
+
