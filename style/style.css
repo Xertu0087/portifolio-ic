@@ -1,0 +1,90 @@
+@import url('https://googleapis.com');
+
+@font-face {
+    font-family: "TakenByVulptures";
+    src: url('../fontes/Taken-by-Vultures-Demo.woff') format("woff");
+    font-weight: 0;
+}
+
+@font-face {
+    font-family: "Apple";
+    src: url('../fontes/AppleGaramond.woff') format("woff");
+    font-weight: 0;
+}
+
+body {
+    font-family: 'Apple';
+    font-size: 25px;
+    color: rgb(247, 233, 186);
+    background-color: #0b0b11;
+    margin: 0;
+} h1 {
+    font-family: 'TakenByVulptures';
+    font-weight: 100;
+    font-size: 140px;
+    margin-top: 0;
+    margin-bottom: 0%;
+} #saudacoes {
+    margin-bottom: 4px;
+    font-size: 40px;
+        font-family: 'Unkempt';
+} .conteudo {
+    line-height: 1.2;
+    width: 100%;
+    height: 100%;
+    border: 1px solid rgb(0, 0, 0);
+} #container {
+      text-align: justify;
+      overflow: scroll;
+      overflow-x: hidden;
+      height: 10em;
+      padding-left: 2rem;
+      padding-right: 2rem;
+      border-top: 4px solid rgb(247, 233, 186);
+      border-left: 4px solid rgb(247, 233, 186);
+      border-right: 4px solid rgb(247, 233, 186);
+      border-bottom: 4px solid rgb(247, 233, 186);
+}  .botao {
+    font-family: 'Apple';
+    border: 1px solid black;
+    box-shadow: 0px 0px 2px #000;
+    text-shadow: -1px 0 #fff, 0 1px #fff, 1px 0 #fff, 0 -1px #fff;
+    text-shadow: -1px 0 #000, 0 1px #000, 1px 0 #000, 0 -1px #000, 0 0;
+    color: rgb(247, 233, 186); /* color font */
+    background-color: #F8E0F7;
+    border-radius: 100px;
+    background: linear-gradient(180deg, rgb(85, 28, 228) 0%, rgb(128, 35, 140) 100%);
+    /* change this if you want */
+    padding-left: 10px;
+    padding-right: 10px;
+    display: inline-block;
+    cursor: pointer;
+    /* you can change this to hidden or pointer */
+    text-decoration: none;
+    letter-spacing: normal;
+    transition: .3s;
+    margin-bottom: 0%;
+  }
+
+  .botao:hover {
+    letter-spacing: 1.5px;
+  }
+  
+  #Intro {
+    background: 
+        linear-gradient(
+            to bottom,
+            transparent 1.75px,
+            transparent 0%,
+            #0b0b11
+        ),
+        url('../imgs/gemaebiffe.avif') no-repeat;
+    background-size: cover;
+    background-color: #0b0b11;
+  }
+
+  .informacoes {
+    padding-left: 25%;
+    padding-right: 25%;
+  }
+  
