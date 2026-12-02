@@ -34,6 +34,7 @@ body {
     height: 100%;
     border: 1px solid rgb(0, 0, 0);
 } #container {
+      overflow: hidden;
       text-align: justify;
       overflow: scroll;
       overflow-x: hidden;
@@ -44,7 +45,17 @@ body {
       border-left: 4px solid rgb(247, 233, 186);
       border-right: 4px solid rgb(247, 233, 186);
       border-bottom: 4px solid rgb(247, 233, 186);
-}  .botao {
+}  
+
+#container::before {
+    content: "";
+    float: right;
+    height: 100%;
+    width: 0;
+}
+
+
+.botao {
     font-family: 'Apple';
     border: 1px solid black;
     box-shadow: 0px 0px 2px #000;
@@ -87,4 +98,18 @@ body {
     padding-left: 25%;
     padding-right: 25%;
   }
-  
+
+#teto {
+    position: relative;
+    float: right;
+    clear: right;
+    cursor: pointer;
+    transform-origin: bottom center; /* Squishes down toward its base */
+    transition: transform 0.12s ease-out;
+    user-select: none;
+    -webkit-user-drag: none;
+}
+
+#teto:active {
+  transform: scale(1.10, 0.85);
+}
