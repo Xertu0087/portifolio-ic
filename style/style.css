@@ -18,22 +18,30 @@ body {
     color: rgb(247, 233, 186);
     background-color: #0b0b11;
     margin: 0;
-} h1 {
+}
+
+h1 {
     font-family: 'TakenByVulptures';
     font-weight: 100;
     font-size: 140px;
     margin-top: 0;
     margin-bottom: 0%;
-} #saudacoes {
+}
+
+#saudacoes {
     margin-bottom: 4px;
     font-size: 40px;
-        font-family: 'Unkempt';
-} .conteudo {
+    font-family: 'Unkempt';
+}
+
+.conteudo {
     line-height: 1.2;
     width: 100%;
     height: 100%;
     border: 1px solid rgb(0, 0, 0);
-} #container {
+}
+
+#container {
       height: 12em;
       overflow-y: auto;
       overflow-x: hidden;
@@ -77,6 +85,7 @@ body {
 
 .botao {
     font-family: 'Apple';
+    font-size: 30px;
     border: 1px solid black;
     box-shadow: 0px 0px 2px #000;
     text-shadow: -1px 0 #fff, 0 1px #fff, 1px 0 #fff, 0 -1px #fff;
@@ -100,24 +109,36 @@ body {
   .botao:hover {
     letter-spacing: 1.5px;
   }
-  
-  #Intro {
-    background: 
-        linear-gradient(
-            to bottom,
-            transparent 1.75px,
-            transparent 0%,
-            #0b0b11
-        ),
-        url('../imgs/gemaebiffe.avif') no-repeat;
-    background-size: cover;
-    background-color: #0b0b11;
-  }
 
-  .informacoes {
-    padding-left: 25%;
-    padding-right: 25%;
-  }
+#Intro {
+  max-width: 100%;
+  margin-inline: auto;
+  
+  align-items: center;
+  justify-items: center;
+  background: 
+      linear-gradient(
+          to bottom,
+          transparent 1.75px,
+          transparent 0%,
+          #0b0b11
+      ),
+      url('../imgs/gemaebiffe.avif') no-repeat;
+  background-size: cover;
+  background-color: #0b0b11;
+}
+
+#botoes {
+  display: flex;
+}
+
+.informacoes {
+  margin-inline: auto;
+  align-items: center;
+  justify-items: center;
+  padding-left: 10%;
+  padding-right: 10%;
+}
 
 #teto {
     position: relative;
