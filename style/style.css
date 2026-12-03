@@ -34,18 +34,39 @@ body {
     height: 100%;
     border: 1px solid rgb(0, 0, 0);
 } #container {
-      overflow: hidden;
-      text-align: justify;
-      overflow: scroll;
+      height: 12em;
+      overflow-y: auto;
       overflow-x: hidden;
-      height: 10em;
+      text-align: justify;
       padding-left: 2rem;
       padding-right: 2rem;
-      border-top: 4px solid rgb(247, 233, 186);
-      border-left: 4px solid rgb(247, 233, 186);
-      border-right: 4px solid rgb(247, 233, 186);
-      border-bottom: 4px solid rgb(247, 233, 186);
-}  
+      border: 4px solid rgb(247, 233, 186);
+}
+
+/*Cada linha*/
+.linha {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  padding: 1rem 0;
+  border-bottom: 1px solid rgba(247, 233, 186, 0.5);
+}
+
+.linha:last-child {
+  border-bottom: none;
+}
+
+.linha img {
+  border: 2px solid #f7e9ba;
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.textoDaLinha p {
+  margin: 0;
+}
 
 #container::before {
     content: "";
@@ -53,7 +74,6 @@ body {
     height: 100%;
     width: 0;
 }
-
 
 .botao {
     font-family: 'Apple';
